@@ -1,0 +1,513 @@
+{
+  "provinces": [
+    {
+      "code": "an_giang",
+      "name": "An Giang",
+      "districts": [
+        { "code": "tp_can_tho", "name": "TP Cần Thơ" },
+        { "code": "chau_doc", "name": "Châu Đốc" },
+        { "code": "tan_chau", "name": "Tân Châu" },
+        { "code": "phu_tan", "name": "Phú Tân" },
+        { "code": "an_phu", "name": "An Phú" },
+        { "code": "tinh_bien", "name": "Tịnh Biên" }
+      ]
+    },
+    {
+      "code": "ba_ria_vung_tau",
+      "name": "Bà Rịa - Vũng Tàu",
+      "districts": [
+        { "code": "vung_tau", "name": "Vũng Tàu" },
+        { "code": "ba_ria", "name": "Bà Rịa" },
+        { "code": "can_gio", "name": "Cần Giờ" },
+        { "code": "long_dien", "name": "Long Điền" },
+        { "code": "dat_do", "name": "Đất Đỏ" },
+        { "code": "xuyen_moc", "name": "Xuyên Mộc" }
+      ]
+    },
+    {
+      "code": "bac_giang",
+      "name": "Bắc Giang",
+      "districts": [
+        { "code": "bac_giang_city", "name": "Thành phố Bắc Giang" },
+        { "code": "yenb", "name": "Yên Bình" },
+        { "code": "yendung", "name": "Yên Dùng" },
+        { "code": "langson", "name": "Lạng Sơn" },
+        { "code": "sonla", "name": "Sơn La" },
+        { "code": "vietyen", "name": "Việt Yên" },
+        { "code": "tienhai", "name": "Tiên Hải" }
+      ]
+    },
+    {
+      "code": "bac_kan",
+      "name": "Bắc Kạn",
+      "districts": [
+        { "code": "bacan_city", "name": "Thành phố Bắc Kạn" },
+        { "code": "nganthoanbinh", "name": "Ngan Thoan Binh" }
+      ]
+    },
+    {
+      "code": "bac_lieu",
+      "name": "Bạc Liêu",
+      "districts": [
+        { "code": "baclieu_city", "name": "Thành phố Bạc Liêu" },
+        { "code": "hongdan", "name": "Hồng Dân" }
+      ]
+    },
+    {
+      "code": "bac_ninh",
+      "name": "Bắc Ninh",
+      "districts": [
+        { "code": "bacninh_city", "name": "Thành phố Bắc Ninh" },
+        { "code": "yenphong", "name": "Yên Phong" }
+      ]
+    },
+    {
+      "code": "ben_tre",
+      "name": "Bến Tre",
+      "districts": [
+        { "code": "bentre_city", "name": "Thành phố Bến Tre" },
+        { "code": "thanhpho", "name": "Thạnh Phú" }
+      ]
+    },
+    {
+      "code": "binh_dinh",
+      "name": "Bình Định",
+      "districts": [
+        { "code": "quy_nhon", "name": "Thành phố Quy Nhơn" },
+        { "code": "an_lao", "name": "An Lão" },
+        { "code": "hoai_an", "name": "Hoài Ân" }
+      ]
+    },
+    {
+      "code": "binh_duong",
+      "name": "Bình Dương",
+      "districts": [
+        { "code": "thudaumot", "name": "Thủ Dầu Một" },
+        { "code": "benhcat", "name": "Bến Cát" },
+        { "code": "thanhung", "name": "Thanh Uyên" }
+      ]
+    },
+    {
+      "code": "binh_phuoc",
+      "name": "Bình Phước",
+      "districts": [
+        { "code": "dontrai", "name": "Đồn Trăi" },
+        { "code": "bundau", "name": "Bù N'Đâu" }
+      ]
+    },
+    {
+      "code": "ca_mau",
+      "name": "Cà Mau",
+      "districts": [
+        { "code": "camau_city", "name": "Thành phố Cà Mau" },
+        { "code": "namcan", "name": "Năm Căn" }
+      ]
+    },
+    {
+      "code": "can_tho",
+      "name": "Cần Thơ",
+      "districts": [
+        { "code": "ninh_kieu", "name": "Ninh Kiều" },
+        { "code": "binh_thuy", "name": "Bình Thủy" },
+        { "code": "cai_rang", "name": "Cái Răng" },
+        { "code": "o_mon", "name": "Ô Môn" },
+        { "code": "thot_not", "name": "Thốt Nốt" }
+      ]
+    },
+    {
+      "code": "cao_bang",
+      "name": "Cao Bằng",
+      "districts": [
+        { "code": "caobang_city", "name": "Thành phố Cao Bằng" },
+        { "code": "ha_lang", "name": "Hà Lang" }
+      ]
+    },
+    {
+      "code": "da_nang",
+      "name": "Đà Nẵng",
+      "districts": [
+        { "code": "hai_chau", "name": "Hải Châu" },
+        { "code": "son_tra", "name": "Sơn Trà" },
+        { "code": "ngu_hanh_son", "name": "Ngũ Hành Sơn" },
+        { "code": "lien_chieu", "name": "Liên Chiểu" }
+      ]
+    },
+    {
+      "code": "dak_lak",
+      "name": "Đắk Lắk",
+      "districts": [
+        { "code": "buon_ma_thuot", "name": "Buôn Ma Thuột" },
+        { "code": "ea_h_leo", "name": "Ea H'leo" }
+      ]
+    },
+    {
+      "code": "dak_nong",
+      "name": "Đắk Nông",
+      "districts": [
+        { "code": "daknong_city", "name": "Thành phố Đắk Nông" }
+      ]
+    },
+    {
+      "code": "dien_bien",
+      "name": "Điện Biên",
+      "districts": [
+        { "code": "dienbien_city", "name": "Thành phố Điện Biên Phủ" }
+      ]
+    },
+    {
+      "code": "dong_nai",
+      "name": "Đồng Nai",
+      "districts": [
+        { "code": "bien_hoa", "name": "Biên Hòa" },
+        { "code": "long_thanh", "name": "Long Thành" },
+        { "code": "thong_nhat", "name": "Thống Nhất" }
+      ]
+    },
+    {
+      "code": "dong_thap",
+      "name": "Đồng Tháp",
+      "districts": [
+        { "code": "cao_lanh", "name": "Cao Lãnh" },
+        { "code": "sa_dec", "name": "Sa Đéc" }
+      ]
+    },
+    {
+      "code": "gia_lai",
+      "name": "Gia Lai",
+      "districts": [
+        { "code": "pleiku", "name": "Pleiku" },
+        { "code": "anych", "name": "An Khê" }
+      ]
+    },
+    {
+      "code": "ha_giang",
+      "name": "Hà Giang",
+      "districts": [
+        { "code": "hagiang_city", "name": "Thành phố Hà Giang" }
+      ]
+    },
+    {
+      "code": "ha_nam",
+      "name": "Hà Nam",
+      "districts": [
+        { "code": "phulyly", "name": "Phủ Lý" }
+      ]
+    },
+    {
+      "code": "ha_noi",
+      "name": "Hà Nội",
+      "districts": [
+        { "code": "hoan_kiem", "name": "Hoàn Kiếm" },
+        { "code": "thanh_xuan", "name": "Thanh Xuân" },
+        { "code": "ba_dinh", "name": "Ba Đình" },
+        { "code": "dong_da", "name": "Đống Đa" },
+        { "code": "hai_ba_trung", "name": "Hai Bà Trưng" },
+        { "code": "cau_giay", "name": "Cầu Giấy" },
+        { "code": "tay_ho", "name": "Tây Hồ" },
+        { "code": "long_bien", "name": "Long Biên" },
+        { "code": "hoang_mai", "name": "Hoàng Mai" },
+        { "code": "thanh_tri", "name": "Thanh Trì" },
+        { "code": "gia_lam", "name": "Gia Lâm" },
+        { "code": "ha_dong", "name": "Hà Đông" }
+      ]
+    },
+    {
+      "code": "ha_tinh",
+      "name": "Hà Tĩnh",
+      "districts": [
+        { "code": "hatinh_city", "name": "Thành phố Hà Tĩnh" }
+      ]
+    },
+    {
+      "code": "hai_duong",
+      "name": "Hải Dương",
+      "districts": [
+        { "code": "haiduong_city", "name": "Thành phố Hải Dương" },
+        { "code": "hai_phong", "name": "Hải Phòng" }
+      ]
+    },
+    {
+      "code": "hai_phong",
+      "name": "Hải Phòng",
+      "districts": [
+        { "code": "hong_bang", "name": "Hồng Bàng" },
+        { "code": "ngo_quyen", "name": "Ngô Quyền" },
+        { "code": "le_chan", "name": "Lê Chân" },
+        { "code": "kien_an", "name": "Kiến An" },
+        { "code": "do_son", "name": "Đồ Sơn" }
+      ]
+    },
+    {
+      "code": "hau_giang",
+      "name": "Hậu Giang",
+      "districts": [
+        { "code": "vig_thuy", "name": "Vị Thanh" }
+      ]
+    },
+    {
+      "code": "hoa_binh",
+      "name": "Hòa Bình",
+      "districts": [
+        { "code": "hoabinh_city", "name": "Thành phố Hòa Bình" }
+      ]
+    },
+    {
+      "code": "hung_yen",
+      "name": "Hưng Yên",
+      "districts": [
+        { "code": "hungyen_city", "name": "Thành phố Hưng Yên" }
+      ]
+    },
+    {
+      "code": "kien_giang",
+      "name": "Kiên Giang",
+      "districts": [
+        { "code": "rach_gia", "name": "Rạch Giá" },
+        { "code": "ha_tien", "name": "Hà Tiên" }
+      ]
+    },
+    {
+      "code": "kon_tum",
+      "name": "Kon Tum",
+      "districts": [
+        { "code": "kontum_city", "name": "Thành phố Kon Tum" }
+      ]
+    },
+    {
+      "code": "lai_chau",
+      "name": "Lai Châu",
+      "districts": [
+        { "code": "laichau_city", "name": "Thành phố Lai Châu" }
+      ]
+    },
+    {
+      "code": "lam_dong",
+      "name": "Lâm Đồng",
+      "districts": [
+        { "code": "da_lat", "name": "Đà Lạt" },
+        { "code": "bao_loc", "name": "Bảo Lộc" }
+      ]
+    },
+    {
+      "code": "lang_son",
+      "name": "Lạng Sơn",
+      "districts": [
+        { "code": "langson_city", "name": "Thành phố Lạng Sơn" }
+      ]
+    },
+    {
+      "code": "lao_cai",
+      "name": "Lào Cai",
+      "districts": [
+        { "code": "laocai_city", "name": "Thành phố Lào Cai" },
+        { "code": "sapa", "name": "Sa Pa" }
+      ]
+    },
+    {
+      "code": "long_an",
+      "name": "Long An",
+      "districts": [
+        { "code": "thanh_hoa", "name": "Thạnh Hóa" },
+        { "code": "tan_thanh", "name": "Tân Thạnh" }
+      ]
+    },
+    {
+      "code": "nam_dinh",
+      "name": "Nam Định",
+      "districts": [
+        { "code": "namdinh_city", "name": "Thành phố Nam Định" }
+      ]
+    },
+    {
+      "code": "nghe_an",
+      "name": "Nghệ An",
+      "districts": [
+        { "code": "vinh", "name": "Thành phố Vinh" },
+        { "code": "thanh_hoa", "name": "Thanh Hóa" }
+      ]
+    },
+    {
+      "code": "ninh_binh",
+      "name": "Ninh Bình",
+      "districts": [
+        { "code": "ninhbinh_city", "name": "Thành phố Ninh Bình" }
+      ]
+    },
+    {
+      "code": "ninh_thuan",
+      "name": "Ninh Thuận",
+      "districts": [
+        { "code": "phanrang", "name": "Phan Rang - Tháp Chàm" }
+      ]
+    },
+    {
+      "code": "phu_tho",
+      "name": "Phú Thọ",
+      "districts": [
+        { "code": "phutho_city", "name": "Thành phố Phú Thọ" }
+      ]
+    },
+    {
+      "code": "phu_yen",
+      "name": "Phú Yên",
+      "districts": [
+        { "code": "tuy_hoa", "name": "Tuy Hòa" }
+      ]
+    },
+    {
+      "code": "quang_binh",
+      "name": "Quảng Bình",
+      "districts": [
+        { "code": "dong_hoi", "name": "Đông Hới" }
+      ]
+    },
+    {
+      "code": "quang_nam",
+      "name": "Quảng Nam",
+      "districts": [
+        { "code": "tam_ky", "name": "Tam Kỳ" },
+        { "code": "hoi_an", "name": "Hội An" }
+      ]
+    },
+    {
+      "code": "quang_ngai",
+      "name": "Quảng Ngãi",
+      "districts": [
+        { "code": "quangngai_city", "name": "Thành phố Quảng Ngãi" }
+      ]
+    },
+    {
+      "code": "quang_ninh",
+      "name": "Quảng Ninh",
+      "districts": [
+        { "code": "ha_long", "name": "Hạ Long" },
+        { "code": "mon_cai", "name": "Mộn Cái" }
+      ]
+    },
+    {
+      "code": "quang_tri",
+      "name": "Quảng Trị",
+      "districts": [
+        { "code": "dong_ha", "name": "Đông Hà" }
+      ]
+    },
+    {
+      "code": "soc_trang",
+      "name": "Sóc Trăng",
+      "districts": [
+        { "code": "soctrang_city", "name": "Thành phố Sóc Trăng" }
+      ]
+    },
+    {
+      "code": "son_la",
+      "name": "Sơn La",
+      "districts": [
+        { "code": "sonla_city", "name": "Thành phố Sơn La" }
+      ]
+    },
+    {
+      "code": "tay_ninh",
+      "name": "Tây Ninh",
+      "districts": [
+        { "code": "tayninh_city", "name": "Thành phố Tây Ninh" }
+      ]
+    },
+    {
+      "code": "thai_binh",
+      "name": "Thái Bình",
+      "districts": [
+        { "code": "thaibinh_city", "name": "Thành phố Thái Bình" }
+      ]
+    },
+    {
+      "code": "thai_nguyen",
+      "name": "Thái Nguyên",
+      "districts": [
+        { "code": "thainguyen_city", "name": "Thành phố Thái Nguyên" }
+      ]
+    },
+    {
+      "code": "thanh_hoa",
+      "name": "Thanh Hóa",
+      "districts": [
+        { "code": "thanhhoa_city", "name": "Thành phố Thanh Hóa" }
+      ]
+    },
+    {
+      "code": "ho_chi_minh",
+      "name": "Thành phố Hồ Chí Minh",
+      "districts": [
+        { "code": "1", "name": "Quận 1" },
+        { "code": "2", "name": "Quận 2" },
+        { "code": "3", "name": "Quận 3" },
+        { "code": "4", "name": "Quận 4" },
+        { "code": "5", "name": "Quận 5" },
+        { "code": "6", "name": "Quận 6" },
+        { "code": "7", "name": "Quận 7" },
+        { "code": "8", "name": "Quận 8" },
+        { "code": "9", "name": "Quận 9" },
+        { "code": "10", "name": "Quận 10" },
+        { "code": "11", "name": "Quận 11" },
+        { "code": "12", "name": "Quận 12" },
+        { "code": "binh_tan", "name": "Bình Tân" },
+        { "code": "binh_thanh", "name": "Bình Thạnh" },
+        { "code": "can_tho_hcm", "name": "Cần Thơ" },
+        { "code": "cu_chi", "name": "Củ Chi" },
+        { "code": "go_vap", "name": "Gò Vấp" },
+        { "code": "phu_nhuan", "name": "Phú Nhuận" },
+        { "code": "tan_binh", "name": "Tân Bình" },
+        { "code": "tan_phu", "name": "Tân Phú" },
+        { "code": "thu_duc", "name": "Thủ Đức" }
+      ]
+    },
+    {
+      "code": "thua_thien_hue",
+      "name": "Thừa Thiên Huế",
+      "districts": [
+        { "code": "hue", "name": "Thành phố Huế" }
+      ]
+    },
+    {
+      "code": "tien_giang",
+      "name": "Tiền Giang",
+      "districts": [
+        { "code": "my_tho", "name": "Mỹ Tho" }
+      ]
+    },
+    {
+      "code": "tra_vinh",
+      "name": "Trà Vinh",
+      "districts": [
+        { "code": "travinh_city", "name": "Thành phố Trà Vinh" }
+      ]
+    },
+    {
+      "code": "tuyen_quang",
+      "name": "Tuyên Quang",
+      "districts": [
+        { "code": "tuyenquang_city", "name": "Thành phố Tuyên Quang" }
+      ]
+    },
+    {
+      "code": "vinh_long",
+      "name": "Vĩnh Long",
+      "districts": [
+        { "code": "vinhlong_city", "name": "Thành phố Vĩnh Long" }
+      ]
+    },
+    {
+      "code": "vinh_phuc",
+      "name": "Vĩnh Phúc",
+      "districts": [
+        { "code": "vinhphuc_city", "name": "Thành phố Vĩnh Phúc" }
+      ]
+    },
+    {
+      "code": "yen_bai",
+      "name": "Yên Bái",
+      "districts": [
+        { "code": "yenbai_city", "name": "Thành phố Yên Bái" }
+      ]
+    }
+  ]
+}
